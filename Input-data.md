@@ -1,0 +1,2 @@
+# Data input 
+Input is spreadsheet workbook (.xlsx) with the orginal data and at least two sheets that must have a naming that starts on "event" and "occurrence", a sheet containing the mapping table called "mapping_table" describing the translation using a faul home brewed syntax, and sheet called transation_table" containing translation values (or be empty in case this is not called for in the translation_table.
