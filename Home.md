@@ -4,7 +4,7 @@
 
 ### What is DH?
 * A quick and dirty tool that map tabular data (think of spreadsheets) with different column-names into a Darwin Core "event-core" structure. 
-* Takes a spreadsheet workbook (.xlsx) with the original data and mapping and translation information and spits out a .zip archive with the data on the right format and the right columns in the right table (if you're lucky). 
+* Takes a spreadsheet workbook (.xlsx) with the (original data)[https://github.com/andersfi/Shiny_DirtyHarry/wiki/Input-data] and mapping and translation information and spits out a .zip archive with the data on the right format and the right columns in the right table (if you're lucky). 
 
 ### What it is not!
 * This is not a data cleaning tool. Field values are parsed raw or translated, but without any sort of quality check. * Input data must be clean with line one being the header line and all fields supposed to be numeric and integers containing numeric and integers values etc. 
