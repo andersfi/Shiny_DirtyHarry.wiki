@@ -6,13 +6,12 @@
 * A quick and dirty tool that map tabular data (think of spreadsheets) with different column-names into a Darwin Core "event-core" structure. 
 * Takes a spreadsheet workbook (.xlsx) with the original data and mapping and translation information and spits out a .zip archive with the data on the right format and the right columns in the right table (if you're lucky). 
 
-
-
 ### What it is not!
-This is not a data cleaning tool. Field values are parsed raw or translated, but without any sort of quality check. The input data must be clean with line one being the header line and all fields supposed to be numeric and integers containing numeric and integers values etc. If you are lucky, straight out errors in the input data will throw back errors and warning messages, or will cause the tool to happily crash. If you're not, errors are passed on to the output data and haunt mankind for eternity. Data qualiity check functionalty may be included later if we decide that this tool is remotely resembeling something usefull. 
+* This is not a data cleaning tool. Field values are parsed raw or translated, but without any sort of quality check. * Input data must be clean with line one being the header line and all fields supposed to be numeric and integers containing numeric and integers values etc. 
+* If you are lucky, straight out errors in the input data will throw back errors and warning messages, or will cause the tool to happily crash. If you're not, errors are passed on to the output data and haunt mankind for eternity.
+* Data quality check functionality may be included later if we decide that this tool is remotely resembling something useful. 
 
-### Input data requirements
-The input data can contain input tables (a.k.a sheet in a spreadsheet workbook) that correspond to the classes "location", "event", "occurrence" and "measurement and fact". The tables must contain one or several columns that alone or together are unique and provide a linkage between the tables. The fields used for this mapping of relations between data must set to map to either "locationID", "eventID" or "occurrenceID" in the mapping table. i.e. if the input data have two tables, one describing the sampling events (e.g. gillnet efforth) and one describing occurrences (e.g. individual fish), the unique column in the sampling event (let's call it "gill_net_Nr") must be mapped to "eventID" and must exist with corresponding values also in the table constituting the occurrences. 
+
 
 ### Input mapping table requirements
 A mapping table consist of five columns describing the term of the input data, what DwC term it should be mapped into, and possible translations and translation functions to apply. 
