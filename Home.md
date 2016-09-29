@@ -2,8 +2,11 @@
 ## Do I feel lucky?' Well, do ya, punk?
 *I know what you’re thinking: 'Did he get all of the coding rigth?' Well, to tell you the truth, in all this excitement, I’ve lost track myself.... you’ve got to ask yourself one question: 'Do I feel lucky?' Well, do you, punk?*
 
-### What is this?
-A quick and dirty tool to map tabular data (think of spreadsheets) with different column-names into a Darwin Core "event-core" structure. It takes as input a spreadsheet workbook (.xlsx) with the orginal data and in two sheets that must have a naming that starts on "event" and "occurrence", a sheet containing the mapping table called "mapping_table" describing the translation using a faul home brewed syntax, and sheet called transation_table" containing translation values (or be empty in case this is not called for in the translation_table. More explanation on the data input-formats as well as tech stuff is given below or at [DirtyHarry's git-hub site](https://github.com/andersfi/Shiny_DirtyHarry/blob/master/README.md). 
+### What is DH?
+* A quick and dirty tool that map tabular data (think of spreadsheets) with different column-names into a Darwin Core "event-core" structure. 
+* Takes a spreadsheet workbook (.xlsx) with the original data and mapping and translation information and spits out a .zip archive with the data on the right format and the right columns in the right table (if you're lucky). 
+
+
 
 ### What it is not!
 This is not a data cleaning tool. Field values are parsed raw or translated, but without any sort of quality check. The input data must be clean with line one being the header line and all fields supposed to be numeric and integers containing numeric and integers values etc. If you are lucky, straight out errors in the input data will throw back errors and warning messages, or will cause the tool to happily crash. If you're not, errors are passed on to the output data and haunt mankind for eternity. Data qualiity check functionalty may be included later if we decide that this tool is remotely resembeling something usefull. 
