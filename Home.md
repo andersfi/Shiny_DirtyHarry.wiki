@@ -1,4 +1,4 @@
-# Welcome to DirtyHarry wiki!
+# Welcome to the DirtyHarry ShinyApp wiki!
 ## Do I feel lucky?' Well, do ya, punk?
 *I know what you’re thinking: 'Did he get all of the coding rigth?' Well, to tell you the truth, in all this excitement, I’ve lost track myself.... you’ve got to ask yourself one question: 'Do I feel lucky?' Well, do you, punk?*
 
